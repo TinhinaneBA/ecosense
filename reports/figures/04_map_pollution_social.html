@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f3f1936ccf5c4f4cc8e93aa30563a615 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 30px; left: 30px;
+     z-index: 1000; background-color: white;
+     padding: 12px; border-radius: 8px;
+     border: 2px solid #ccc; font-size: 13px;">
+  <b>🌫️ Niveau de pollution NO2</b><br>
+  <span style="color:#F44336">●</span> Élevé (> 35 µg/m³)<br>
+  <span style="color:#FF9800">●</span> Modéré (25-35 µg/m³)<br>
+  <span style="color:#4CAF50">●</span> Faible (< 25 µg/m³)<br>
+  <br><i>Taille = taux de pauvreté</i>
+</div>
+    
+            <div class="folium-map" id="map_f3f1936ccf5c4f4cc8e93aa30563a615" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f3f1936ccf5c4f4cc8e93aa30563a615 = L.map(
+                "map_f3f1936ccf5c4f4cc8e93aa30563a615",
+                {
+                    center: [49.1, 0.3],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3a046890c3e8c6976861af189983701b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3a046890c3e8c6976861af189983701b.addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+            var circle_marker_517ae94dd7ca28641da580fd17f878ae = L.circleMarker(
+                [48.431, 0.0923],
+                {"bubblingMouseEvents": true, "color": "#4CAF50", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4CAF50", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 22.679999999999996, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_280b073046dd04341723d2154d72460a = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_b613d4cd6075263ccd75274d3425ef12 = $(`<div id="html_b613d4cd6075263ccd75274d3425ef12" style="width: 100.0%; height: 100.0%;">             <b>Alençon</b><br>             NO2 moyen : 23.5 µg/m³<br>             PM2.5 moyen : 13.0 µg/m³<br>             Revenu médian : 19,500 €<br>             Taux chômage : 11.2%<br>             Taux pauvreté : 18.9%         </div>`)[0];
+                popup_280b073046dd04341723d2154d72460a.setContent(html_b613d4cd6075263ccd75274d3425ef12);
+            
+        
+
+        circle_marker_517ae94dd7ca28641da580fd17f878ae.bindPopup(popup_280b073046dd04341723d2154d72460a)
+        ;
+
+        
+    
+    
+            circle_marker_517ae94dd7ca28641da580fd17f878ae.bindTooltip(
+                `<div>
+                     Alençon — NO2: 23.5 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8cb4bb8677c300b43ac7c7de71098549 = L.circleMarker(
+                [49.1846, -0.3722],
+                {"bubblingMouseEvents": true, "color": "#4CAF50", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4CAF50", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 23.76, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_c9b5a27a7502b39e9baceee261eae2ec = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2b102ef5cc61358fb28f25adffe972f9 = $(`<div id="html_2b102ef5cc61358fb28f25adffe972f9" style="width: 100.0%; height: 100.0%;">             <b>Caen</b><br>             NO2 moyen : 24.2 µg/m³<br>             PM2.5 moyen : 13.1 µg/m³<br>             Revenu médian : 20,100 €<br>             Taux chômage : 12.1%<br>             Taux pauvreté : 19.8%         </div>`)[0];
+                popup_c9b5a27a7502b39e9baceee261eae2ec.setContent(html_2b102ef5cc61358fb28f25adffe972f9);
+            
+        
+
+        circle_marker_8cb4bb8677c300b43ac7c7de71098549.bindPopup(popup_c9b5a27a7502b39e9baceee261eae2ec)
+        ;
+
+        
+    
+    
+            circle_marker_8cb4bb8677c300b43ac7c7de71098549.bindTooltip(
+                `<div>
+                     Caen — NO2: 24.2 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9da5ca9391c21a6af7fa0440692d17b8 = L.circleMarker(
+                [49.6277, -1.6356],
+                {"bubblingMouseEvents": true, "color": "#4CAF50", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4CAF50", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 24.479999999999997, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_ae23b2e503a5c354e75e2608b348f14a = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_4fe67126a44800ddab00e6a20dc2fab3 = $(`<div id="html_4fe67126a44800ddab00e6a20dc2fab3" style="width: 100.0%; height: 100.0%;">             <b>Cherbourg</b><br>             NO2 moyen : 23.5 µg/m³<br>             PM2.5 moyen : 12.9 µg/m³<br>             Revenu médian : 19,200 €<br>             Taux chômage : 11.9%<br>             Taux pauvreté : 20.4%         </div>`)[0];
+                popup_ae23b2e503a5c354e75e2608b348f14a.setContent(html_4fe67126a44800ddab00e6a20dc2fab3);
+            
+        
+
+        circle_marker_9da5ca9391c21a6af7fa0440692d17b8.bindPopup(popup_ae23b2e503a5c354e75e2608b348f14a)
+        ;
+
+        
+    
+    
+            circle_marker_9da5ca9391c21a6af7fa0440692d17b8.bindTooltip(
+                `<div>
+                     Cherbourg — NO2: 23.5 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_97281992ee0c144dcc661da30ee4984d = L.circleMarker(
+                [49.018, 1.1406],
+                {"bubblingMouseEvents": true, "color": "#4CAF50", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#4CAF50", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 28.2, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_812e1cce31d236bcfce187580e4f3e5b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2f096d44acc097af322281105d16a504 = $(`<div id="html_2f096d44acc097af322281105d16a504" style="width: 100.0%; height: 100.0%;">             <b>Evreux</b><br>             NO2 moyen : 23.5 µg/m³<br>             PM2.5 moyen : 13.1 µg/m³<br>             Revenu médian : 18,900 €<br>             Taux chômage : 14.3%<br>             Taux pauvreté : 23.5%         </div>`)[0];
+                popup_812e1cce31d236bcfce187580e4f3e5b.setContent(html_2f096d44acc097af322281105d16a504);
+            
+        
+
+        circle_marker_97281992ee0c144dcc661da30ee4984d.bindPopup(popup_812e1cce31d236bcfce187580e4f3e5b)
+        ;
+
+        
+    
+    
+            circle_marker_97281992ee0c144dcc661da30ee4984d.bindTooltip(
+                `<div>
+                     Evreux — NO2: 23.5 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0284d3fe17252278beda5cc5f2a0ad9a = L.circleMarker(
+                [49.4958, 0.1312],
+                {"bubblingMouseEvents": true, "color": "#F44336", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F44336", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 33.96, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_e0d5e706db4acdd6e55abe9d0afe69c1 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_714ac8c996a65372f0c9f084b13527fe = $(`<div id="html_714ac8c996a65372f0c9f084b13527fe" style="width: 100.0%; height: 100.0%;">             <b>Le Havre</b><br>             NO2 moyen : 37.6 µg/m³<br>             PM2.5 moyen : 19.5 µg/m³<br>             Revenu médian : 19,840 €<br>             Taux chômage : 17.2%<br>             Taux pauvreté : 28.3%         </div>`)[0];
+                popup_e0d5e706db4acdd6e55abe9d0afe69c1.setContent(html_714ac8c996a65372f0c9f084b13527fe);
+            
+        
+
+        circle_marker_0284d3fe17252278beda5cc5f2a0ad9a.bindPopup(popup_e0d5e706db4acdd6e55abe9d0afe69c1)
+        ;
+
+        
+    
+    
+            circle_marker_0284d3fe17252278beda5cc5f2a0ad9a.bindTooltip(
+                `<div>
+                     Le Havre — NO2: 37.6 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b524317b609f9d1a27f0bf1631d32de4 = L.circleMarker(
+                [49.4412, 1.0912],
+                {"bubblingMouseEvents": true, "color": "#F44336", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F44336", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 26.52, "stroke": true, "weight": 3}
+            ).addTo(map_f3f1936ccf5c4f4cc8e93aa30563a615);
+        
+    
+        var popup_99db3ed202c27a1be9a85dad93268131 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2095d0bab845aa5cde2ccc7dcefa5e33 = $(`<div id="html_2095d0bab845aa5cde2ccc7dcefa5e33" style="width: 100.0%; height: 100.0%;">             <b>Rouen</b><br>             NO2 moyen : 37.3 µg/m³<br>             PM2.5 moyen : 19.3 µg/m³<br>             Revenu médian : 21,350 €<br>             Taux chômage : 13.8%<br>             Taux pauvreté : 22.1%         </div>`)[0];
+                popup_99db3ed202c27a1be9a85dad93268131.setContent(html_2095d0bab845aa5cde2ccc7dcefa5e33);
+            
+        
+
+        circle_marker_b524317b609f9d1a27f0bf1631d32de4.bindPopup(popup_99db3ed202c27a1be9a85dad93268131)
+        ;
+
+        
+    
+    
+            circle_marker_b524317b609f9d1a27f0bf1631d32de4.bindTooltip(
+                `<div>
+                     Rouen — NO2: 37.3 µg/m³
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
