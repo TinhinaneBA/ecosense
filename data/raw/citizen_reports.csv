@@ -1,0 +1,115 @@
+ville,texte,date,sentiment_score,nb_likes
+Alençon,Les exploitations agricoles intensives dans la région utilisent trop de produits phytosanitaires.,2020-01-05,-0.6341878707090172,5
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2020-01-20,-0.48002885537778783,143
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2020-01-22,-0.994346955824226,88
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2020-02-04,-0.27254367833697435,49
+Alençon,Les exploitations agricoles intensives dans la région utilisent trop de produits phytosanitaires.,2020-02-16,-0.4403902313862449,51
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2020-03-05,-0.9874908746070449,8
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2020-05-29,-0.5273333915447913,85
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2020-06-10,-0.6838798111985485,13
+Le Havre,"Les camions du port traversent notre quartier en permanence, la pollution sonore et atmosphérique est invivable.",2020-06-15,-0.9893880310721068,88
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2020-07-08,-0.9275148523737433,50
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2020-07-09,-0.7554423845702545,66
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2020-07-26,-0.2823117920379383,53
+Rouen,L'air de Rouen est parmi les plus pollués de France. Nos enfants méritent mieux que ça.,2020-08-07,-0.9588169990000085,128
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2020-08-17,-0.6855218202665916,7
+Evreux,Les riverains de la zone industrielle subissent des nuisances sonores et olfactives inacceptables.,2020-09-02,-0.7124070790241959,25
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2020-09-10,-0.9926423587066963,98
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2020-10-03,-0.5060147922978268,57
+Cherbourg,La pollution lumineuse et sonore du port de commerce affecte notre qualité de vie nocturne.,2020-10-10,-0.4648607522695203,60
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2020-10-31,-0.9701214490006285,69
+Le Havre,"Les camions du port traversent notre quartier en permanence, la pollution sonore et atmosphérique est invivable.",2020-11-11,-0.5493694257235686,8
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2020-12-11,-0.21426532533645148,59
+Rouen,Les camions de la zone logistique de Saint-Étienne-du-Rouvray nous asphyxient du matin au soir.,2021-02-04,-0.4174269211105123,23
+Le Havre,Les émissions de CO2 du terminal pétrolier sont visibles à l'oeil nu. Nous demandons des mesures urgentes aux autorités.,2021-02-22,-0.38298372265124336,4
+Alençon,Les exploitations agricoles intensives dans la région utilisent trop de produits phytosanitaires.,2021-03-19,-0.7386790065631672,7
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2021-03-28,-0.2796655542693356,8
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2021-04-11,-0.9200200673455977,87
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2021-04-14,-0.7878381058546197,37
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2021-05-07,-0.8872606200201899,14
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2021-05-11,-0.557788026531608,94
+Le Havre,Les émissions de CO2 du terminal pétrolier sont visibles à l'oeil nu. Nous demandons des mesures urgentes aux autorités.,2021-05-17,-0.7512141426274702,36
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2021-07-04,-0.2506160090106123,128
+Le Havre,La poussière noire qui se dépose sur nos voitures et balcons vient clairement des installations portuaires.,2021-07-17,-0.549379542418893,131
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2021-07-19,-0.5626317765253763,53
+Evreux,L'usine chimique de la zone industrielle émet des odeurs nauséabondes plusieurs fois par semaine.,2021-07-23,-0.2559865321513345,23
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2021-08-09,-0.25149200462324195,103
+Evreux,L'usine chimique de la zone industrielle émet des odeurs nauséabondes plusieurs fois par semaine.,2021-09-17,-0.5079942186406642,85
+Rouen,Les niveaux de dioxines dans les jardins potagers du quartier Saint-Sever sont alarmants selon les analyses.,2021-09-19,-0.7179449149326648,2
+Rouen,La Seine est de plus en plus polluée par les rejets industriels de la zone industrielle de la vallée.,2021-10-10,-0.6121360229128134,50
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2021-10-15,-0.28799572654594696,142
+Rouen,"Depuis l'incendie de Lubrizol, nous vivons avec la peur au ventre. Les autorités minimisent les risques.",2021-11-12,-0.35350369634846635,133
+Le Havre,Mon fils asthmatique fait des crises plus fréquentes depuis que la nouvelle usine a ouvert. Coïncidence ?,2021-11-14,-0.48995402291582946,34
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2021-11-18,-0.925060185737526,114
+Rouen,L'air de Rouen est parmi les plus pollués de France. Nos enfants méritent mieux que ça.,2021-11-29,-0.5123485328160825,129
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2021-12-27,-0.4623790917638405,50
+Le Havre,Les émissions de CO2 du terminal pétrolier sont visibles à l'oeil nu. Nous demandons des mesures urgentes aux autorités.,2022-02-18,-0.7352815801178807,47
+Evreux,Les riverains de la zone industrielle subissent des nuisances sonores et olfactives inacceptables.,2022-02-23,-0.3210641640602604,136
+Rouen,"Depuis l'incendie de Lubrizol, nous vivons avec la peur au ventre. Les autorités minimisent les risques.",2022-03-06,-0.35706233848070834,43
+Caen,Les espaces verts de Caen sont insuffisants dans certains quartiers populaires. L'inégalité verte est réelle.,2022-03-11,-0.6048850278532523,47
+Cherbourg,La pollution lumineuse et sonore du port de commerce affecte notre qualité de vie nocturne.,2022-03-26,-0.7753821100473154,34
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2022-05-10,-0.8532521681070689,71
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2022-05-13,-0.9230587591268634,127
+Le Havre,Mon fils asthmatique fait des crises plus fréquentes depuis que la nouvelle usine a ouvert. Coïncidence ?,2022-05-20,-0.9676531283692549,14
+Alençon,Les exploitations agricoles intensives dans la région utilisent trop de produits phytosanitaires.,2022-05-26,-0.8444959728041016,93
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2022-05-28,-0.33700999267845644,123
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2022-05-30,-0.8065181672796387,47
+Rouen,Les camions de la zone logistique de Saint-Étienne-du-Rouvray nous asphyxient du matin au soir.,2022-06-02,-0.21326148728412564,138
+Caen,Les espaces verts de Caen sont insuffisants dans certains quartiers populaires. L'inégalité verte est réelle.,2022-07-02,-0.8713535588660011,81
+Evreux,Les riverains de la zone industrielle subissent des nuisances sonores et olfactives inacceptables.,2022-07-09,-0.5107890313074556,59
+Le Havre,Mon fils asthmatique fait des crises plus fréquentes depuis que la nouvelle usine a ouvert. Coïncidence ?,2022-08-18,-0.6936585001969682,130
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2022-10-13,-0.23106238052052064,81
+Le Havre,Les émissions de CO2 du terminal pétrolier sont visibles à l'oeil nu. Nous demandons des mesures urgentes aux autorités.,2022-11-17,-0.3095172592995251,71
+Alençon,Les exploitations agricoles intensives dans la région utilisent trop de produits phytosanitaires.,2022-12-12,-0.7827656673442065,107
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2023-01-20,-0.536908083593953,31
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2023-01-27,-0.2157347330271634,115
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2023-02-17,-0.28978392099123207,115
+Rouen,"Pollution aux particules fines ce matin, alerte orange. Pourtant aucun message d'alerte des autorités locales.",2023-02-21,-0.5934409786074251,92
+Le Havre,La poussière noire qui se dépose sur nos voitures et balcons vient clairement des installations portuaires.,2023-04-09,-0.8375510202121845,12
+Cherbourg,La pollution lumineuse et sonore du port de commerce affecte notre qualité de vie nocturne.,2023-04-30,-0.48362216327426577,16
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2023-05-03,-0.4739096861597253,32
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2023-05-28,-0.6240443888072456,45
+Rouen,Les niveaux de dioxines dans les jardins potagers du quartier Saint-Sever sont alarmants selon les analyses.,2023-06-08,-0.27453724676339675,128
+Caen,Le trafic automobile sur le périphérique génère une pollution importante dans les quartiers adjacents.,2023-06-10,-0.7206323403098713,47
+Rouen,La Seine est de plus en plus polluée par les rejets industriels de la zone industrielle de la vallée.,2023-06-11,-0.7299078628770976,58
+Rouen,"Depuis l'incendie de Lubrizol, nous vivons avec la peur au ventre. Les autorités minimisent les risques.",2023-06-20,-0.8710229701967964,65
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2023-07-30,-0.652484507591657,20
+Rouen,"Depuis l'incendie de Lubrizol, nous vivons avec la peur au ventre. Les autorités minimisent les risques.",2023-09-25,-0.2859528012080177,74
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2023-09-29,-0.6840947854595443,135
+Rouen,"Pollution aux particules fines ce matin, alerte orange. Pourtant aucun message d'alerte des autorités locales.",2023-10-01,-0.5903255533605751,146
+Le Havre,"Les camions du port traversent notre quartier en permanence, la pollution sonore et atmosphérique est invivable.",2023-10-01,-0.921862308794893,83
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2023-10-22,-0.4533891849396334,7
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2023-10-28,-0.29320478218699275,123
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2023-10-28,-0.519107990605433,130
+Rouen,La Seine est de plus en plus polluée par les rejets industriels de la zone industrielle de la vallée.,2023-10-29,-0.8249886243415439,112
+Rouen,Les niveaux de dioxines dans les jardins potagers du quartier Saint-Sever sont alarmants selon les analyses.,2023-11-01,-0.4818479035669101,120
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2023-11-12,-0.7506311391284712,133
+Rouen,Les camions de la zone logistique de Saint-Étienne-du-Rouvray nous asphyxient du matin au soir.,2024-01-02,-0.3907043077370259,122
+Le Havre,L'eau de la plage est parfois interdite à la baignade à cause des rejets industriels. La Ville ne fait rien.,2024-02-04,-0.9887361418279325,80
+Le Havre,Encore une nuit avec des odeurs chimiques. La zone industrielle Port 2000 empoisonne notre vie quotidienne.,2024-02-09,-0.22433229778835306,43
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2024-02-17,-0.5139641184788493,20
+Le Havre,Les émissions de CO2 du terminal pétrolier sont visibles à l'oeil nu. Nous demandons des mesures urgentes aux autorités.,2024-02-22,-0.7132274171645818,40
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2024-02-24,-0.24915783278739978,129
+Rouen,La Seine est de plus en plus polluée par les rejets industriels de la zone industrielle de la vallée.,2024-02-29,-0.7968676688525242,11
+Cherbourg,Les activités de la base navale impactent la qualité de l'eau dans la rade de Cherbourg. Personne n'en parle.,2024-03-07,-0.4802936807622282,134
+Evreux,Les riverains de la zone industrielle subissent des nuisances sonores et olfactives inacceptables.,2024-03-09,-0.9958521097808106,35
+Rouen,La Seine est de plus en plus polluée par les rejets industriels de la zone industrielle de la vallée.,2024-03-13,-0.4429565817281693,130
+Rouen,Les camions de la zone logistique de Saint-Étienne-du-Rouvray nous asphyxient du matin au soir.,2024-03-14,-0.9277681839564733,96
+Le Havre,Mon fils asthmatique fait des crises plus fréquentes depuis que la nouvelle usine a ouvert. Coïncidence ?,2024-04-26,-0.6485307985073838,62
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2024-05-03,-0.5801802717932887,14
+Le Havre,La qualité de l'air dans le quartier de Caucriauville est catastrophique. La raffinerie Total rejette des fumées noires régulièrement.,2024-05-09,-0.21341529135456938,130
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2024-06-22,-0.8171599825621603,143
+Rouen,L'air de Rouen est parmi les plus pollués de France. Nos enfants méritent mieux que ça.,2024-06-24,-0.7721276044980259,80
+Rouen,Les camions de la zone logistique de Saint-Étienne-du-Rouvray nous asphyxient du matin au soir.,2024-07-19,-0.8840841023270215,67
+Rouen,"Depuis l'incendie de Lubrizol, nous vivons avec la peur au ventre. Les autorités minimisent les risques.",2024-07-21,-0.35404787586875,91
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2024-08-12,-0.9548707367783198,87
+Evreux,L'usine chimique de la zone industrielle émet des odeurs nauséabondes plusieurs fois par semaine.,2024-08-13,-0.8879327878107808,129
+Alençon,La qualité de l'air à Alençon est globalement bonne mais les pics de pollution hivernale restent à surveiller.,2024-08-15,-0.8759667066178046,124
+Le Havre,L'odeur de soufre près du port est insupportable depuis plusieurs jours. Mes enfants ont du mal à respirer et je suis inquiet pour leur santé.,2024-09-20,-0.5225198736428104,121
+Caen,Les espaces verts de Caen sont insuffisants dans certains quartiers populaires. L'inégalité verte est réelle.,2024-09-25,-0.44648384184584533,67
+Le Havre,La poussière noire qui se dépose sur nos voitures et balcons vient clairement des installations portuaires.,2024-10-23,-0.8885348364752994,142
+Evreux,Les pesticides utilisés dans les champs agricoles autour d'Evreux contaminent notre eau potable selon les analyses récentes.,2024-11-03,-0.2375425223808374,92
+Le Havre,Mon fils asthmatique fait des crises plus fréquentes depuis que la nouvelle usine a ouvert. Coïncidence ?,2024-11-27,-0.42261638306810145,141
+Rouen,"Pollution aux particules fines ce matin, alerte orange. Pourtant aucun message d'alerte des autorités locales.",2024-11-29,-0.5272856454494066,146
+Caen,La qualité de l'air à Caen s'est améliorée mais les pics hivernaux restent préoccupants pour les personnes âgées.,2024-12-07,-0.7271469191597932,41
+Evreux,L'usine chimique de la zone industrielle émet des odeurs nauséabondes plusieurs fois par semaine.,2024-12-21,-0.6842468265524222,53

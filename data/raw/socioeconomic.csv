@@ -1,0 +1,7 @@
+ville,code_insee,revenu_median,taux_chomage,pop_pauvrete_pct,densite_industrie,source
+Le Havre,76351,19840,17.2,28.3,9.2,INSEE_Filosofi_2021
+Rouen,76540,21350,13.8,22.1,7.8,INSEE_Filosofi_2021
+Caen,14118,20100,12.1,19.8,3.1,INSEE_Filosofi_2021
+Cherbourg,50129,19200,11.9,20.4,4.5,INSEE_Filosofi_2021
+Evreux,27229,18900,14.3,23.5,5.2,INSEE_Filosofi_2021
+Alençon,61001,19500,11.2,18.9,2.8,INSEE_Filosofi_2021
