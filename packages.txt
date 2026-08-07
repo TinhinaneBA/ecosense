@@ -1,9 +1,3 @@
-# ==============================================================================
-# EcoSense — packages.txt
-# Dépendances SYSTÈME (Debian/Ubuntu) requises par geopandas sur Streamlit
-# Cloud. Streamlit Cloud lit ce fichier automatiquement s'il est à la racine
-# du repo, en plus de requirements.txt.
-# ==============================================================================
 gdal-bin
 libgdal-dev
 libspatialindex-dev
