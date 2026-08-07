@@ -9,7 +9,8 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange.svg)](https://scikit-learn.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
- **App live :** [À COMPLÉTER après déploiement Streamlit Cloud]
+ **App live :** https://ecosense-qsqxwyuxzhn9pktbncp5pg.streamlit.app/
+
  **Dashboard :** 6 onglets interactifs (voir ci-dessous)
 
 ---
@@ -110,7 +111,7 @@ ecosense/
 │   └── visualization/
 │       └── maps.py                 # Fonctions Folium
 ├── app/
-│   └── dashboard.py                 # Dashboard Streamlit (6 onglets)
+│   └── streamlit_app.py                 # Dashboard Streamlit (6 onglets)
 ├── models/
 │   └── rf_no2_predictor.joblib      # Modèle Random Forest entraîné
 ├── reports/
