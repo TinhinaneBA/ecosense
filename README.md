@@ -202,7 +202,7 @@ Exécuter les notebooks dans l'ordre : `01` → `02` → `03` → `04` → `05`.
 
 ##  Auteur
 
-**Tinhinane** — Étudiante M2 IWOCS (Ingénierie Web, Objets Connectés et Systèmes complexes), Université Le Havre Normandie
+**Tinhinane BEN AISSA** — Étudiante M2 IWOCS (Ingénierie Web, Objets Connectés et Systèmes complexes), Université Le Havre Normandie
 
 - GitHub : [@TinhinaneBA](https://github.com/TinhinaneBA)
 
